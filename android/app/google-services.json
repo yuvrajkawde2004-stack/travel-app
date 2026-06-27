@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461077882054",
+    "project_id": "fleetledger-2c526",
+    "storage_bucket": "fleetledger-2c526.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461077882054:android:4372130c421301842263c7",
+        "android_client_info": {
+          "package_name": "com.example.final_travel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6ppgYAG60xJ-mgUZuuzEUGLIPoSUsbZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
